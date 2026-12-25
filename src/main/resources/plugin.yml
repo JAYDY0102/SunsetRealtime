@@ -1,4 +1,5 @@
 name: Realtime
 main: io.github.jaydy0102.Realtime
-version: 1.0.0
+version: 2.0.0
 description: happy new year
+api-version: '26.4.1'

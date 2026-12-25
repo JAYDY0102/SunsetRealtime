@@ -13,8 +13,9 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:26.3.build.+")
+    compileOnly("io.papermc.paper:paper-api:26.4.1.build.90-beta")
     compileOnly("net.dmulloy2:ProtocolLib:5.4.0")
+    implementation("org.shredzone.commons:commons-suncalc:3.11")
 }
 
 java {
